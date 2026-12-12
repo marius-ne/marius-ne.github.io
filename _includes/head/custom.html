@@ -1,9 +1,11 @@
 <!-- start custom head snippets -->
 
-<!-- favicon from https://commons.wikimedia.org/wiki/File:OOjs_UI_icon_academic-progressive.svg -->
-<link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon-180x180.png' | relative_url }}">
+{% comment %} Favicon: swallow-tailed kite (Elanoides) silhouette by Andy Wilson, PhyloPic, CC0 1.0
+  https://www.phylopic.org/images/759c47b5-e889-4bc8-95fe-39518f3e02ff
+  The SVG turns light when the browser is in dark mode; the PNG is for browsers without SVG favicons. {% endcomment %}
 <link rel="icon" type="image/png" href="{{ '/images/favicon-32x32.png' | relative_url }}" sizes="32x32">
-<link rel="icon" type="image/png" href="{{ '/images/favicon-192x192.png' | relative_url }}" sizes="192x192">
+<link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon-180x180.png' | relative_url }}">
 <link rel="manifest" href="{{ '/images/manifest.json' | relative_url }}">
 
 {% comment %} MathJax for posts and publications, or any page with `math: true` {% endcomment %}

@@ -69,7 +69,7 @@ $sn-max: 18.75rem;
 
   --fs-body: 1.125rem;     /* body text size */
   --lh-body: 1.6;          /* line spacing of body text */
-  --fs-toc: 1.125rem;      /* "Contents" list next to posts (same size as body text, as on darioamodei.com) */
+  --fs-toc: 1.4rem;       /* "Contents" list next to posts */
 
   /* Layout (set by the Sass variables at the top of this file) */
   --measure: #{$measure};
