@@ -1,5 +1,6 @@
 {
-	"name": "OOjs UI icon academic-progressive",
+	"name": "Marius Neuhalfen",
+	"short_name": "Marius Neuhalfen",
 	"icons": [
 		{
 			"src": "/images/favicon-192x192.png",
@@ -11,5 +12,7 @@
 			"sizes": "512x512",
 			"type": "image/png"
 		}
-	]
+	],
+	"background_color": "#f5f4ee",
+	"theme_color": "#f5f4ee"
 }
