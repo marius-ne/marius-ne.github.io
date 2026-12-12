@@ -12,7 +12,7 @@ The contents on the left are built from the `##` and `###` headings. Set `toc: f
 
 ## Text
 
-Body text is set in Palatino, the fallback LessWrong uses when Warnock Pro is not available; titles and headings use ET Book. Links look like [this link](https://example.com), *emphasis* like this, and **strong text** like this.[^fonts]
+Everything is set in Palatino, the serif LessWrong uses when Warnock Pro is not available. Links look like [this link](https://example.com), *emphasis* like this, and **strong text** like this.[^fonts]
 
 > A quote is set in italics with a thin rule on the left, as on darioamodei.com. It can span several lines and keeps the reading rhythm of the body text.
 
