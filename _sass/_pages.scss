@@ -1,0 +1,143 @@
+/* ==========================================================================
+   Simple pages: writing archive, publications, code, 404
+   ========================================================================== */
+
+.page-header {
+  margin-bottom: 2rem;
+}
+
+.page-title {
+  margin: 0.4em 0 0.3em;
+  font-size: 2.6rem;
+  line-height: 1.1;
+}
+
+.page-lead {
+  margin: 0;
+  color: var(--text-2);
+}
+
+.page-section + .page-section {
+  margin-top: 2.75rem;
+}
+
+.page-section-title {
+  margin: 0 0 0.8rem;
+  font-size: 1.4rem;
+  line-height: 1.2;
+}
+
+/* Bulleted link list, as on the darioamodei.com home page */
+.link-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    margin: 0;
+    padding-left: 1em;
+    line-height: 1.5;
+  }
+
+  li::before {
+    content: "\2022";
+    display: inline-block;
+    margin-left: -0.75em;
+    margin-right: 0.35em;
+  }
+
+  .note {
+    font-size: 0.9em;
+    color: var(--text-2);
+  }
+
+  .desc {
+    display: block;
+    margin-top: 0.15em;
+    font-size: 0.9em;
+    color: var(--text-2);
+  }
+}
+
+/* Components used inside .prose keep their own spacing */
+.prose {
+  .card-list,
+  .entry-list,
+  .link-list,
+  .link-row,
+  .card-links,
+  .cv-list {
+    padding-left: 0;
+  }
+
+  .card-list > li,
+  .entry-list > li,
+  .link-list > li,
+  .link-row > li,
+  .card-links > li {
+    margin-bottom: 0;
+  }
+
+  .card-title {
+    font-size: 1.35rem;
+    line-height: 1.2;
+    margin: 0 0 0.35rem;
+  }
+
+  .entry h3 {
+    font-size: 1.3rem;
+    margin: 0 0 0.3rem;
+  }
+
+  .page-section-title {
+    font-size: 1.4rem;
+    line-height: 1.2;
+    margin: 0 0 0.8rem;
+  }
+
+  .card-meta,
+  .card-desc {
+    margin: 0 0 0.15rem;
+  }
+
+  .card-desc {
+    margin: 0;
+  }
+}
+
+@media (max-width: $bp-small - 1) {
+  .prose .card-title {
+    font-size: 1.15rem;
+  }
+}
+
+/* Entries on the code page */
+.entry-list {
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.entry {
+  padding: 1rem 0;
+  border-top: 1px solid var(--border);
+
+  &:first-child {
+    border-top: 0;
+    padding-top: 0;
+  }
+
+  h3 {
+    margin: 0 0 0.3rem;
+    font-size: 1.3rem;
+    line-height: 1.25;
+  }
+
+  p {
+    margin: 0 0 0.4rem;
+    color: var(--text-2);
+  }
+}

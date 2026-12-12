@@ -1,0 +1,39 @@
+# Short CV on the home page, newest first.
+# Fields: role, org, place (optional), period, url (optional, links the organisation).
+# The full CV is files/cv.pdf.
+
+- role: "Machine Learning & Computer Vision Engineer"
+  org: "Blackswan Space"
+  place: "Vilnius (remote)"
+  period: "Oct 2025 – present"
+  url: "https://blackswanspace.com/"
+
+- role: "M.Sc. Mechanical Engineering"
+  org: "RWTH Aachen University"
+  place: "Germany"
+  period: "2025 – 2027"
+  url: "https://www.rwth-aachen.de/"
+
+- role: "Intern, pose estimation (with B.Sc. thesis)"
+  org: "Blackswan Space"
+  place: "Vilnius"
+  period: "Mar – Sep 2025"
+  url: "https://blackswanspace.com/"
+
+- role: "Intern, vision-based navigation"
+  org: "European Space Agency (ESTEC)"
+  place: "Noordwijk"
+  period: "Jul – Dec 2024"
+  url: "https://www.esa.int/"
+
+- role: "Diplôme d'Ingénieur, General Engineering"
+  org: "École Centrale de Lille"
+  place: "France"
+  period: "2022 – 2024"
+  url: "https://centralelille.fr/"
+
+- role: "B.Sc. Mechanical Engineering"
+  org: "RWTH Aachen University"
+  place: "Germany"
+  period: "2020 – 2025"
+  url: "https://www.rwth-aachen.de/"

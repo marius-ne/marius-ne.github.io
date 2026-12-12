@@ -1,50 +1,27 @@
 ---
-layout: archive
+layout: page
 title: "Code"
 permalink: /codeMaster/
-author_profile: true
 ---
-
 
 <p>
   Welcome to the Code section of my website. Here I share mainly Jupyter notebooks with interesting stuff I've done and learned in the past.
-  <br>
-  The notebooks are statically rendered with the help of <a href="https://nbviewer.org/" target="_blank" rel="noopener noreferrer" style="color: #007bff; text-decoration: none;">nbviewer.com</a>. Shoutout to the people who maintain this amazing project.
-  <br>
-  In the future I might upgrade to the <code>jupyter-book</code> package, which also allows cell execution, if anybody has any guidance on how to make this work with github-pages I would be happy to hear from you!
-  <br>
-  For more of my programming output, see <a href="https://nbviewer.org/" target="_blank" rel="noopener noreferrer" style="color: #007bff; text-decoration: none;">my Github</a>.
 </p>
-  
+<p>
+  The notebooks are statically rendered with the help of <a href="https://nbviewer.org/">nbviewer.org</a>. Shoutout to the people who maintain this amazing project.
+  In the future I might upgrade to the <code>jupyter-book</code> package, which also allows cell execution. If anybody has any guidance on how to make this work with GitHub Pages, I would be happy to hear from you!
+</p>
+<p>
+  For more of my programming output, see <a href="https://github.com/{{ site.author.github }}">my GitHub</a>.
+</p>
 
-{% include base_path %}
-
-<div class="notebook-list">
-
-  <div class="notebook-item" style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px; background-color: #f9f9f9;">
-    <h3 style="margin: 0 0 10px;">Chapter 8 - Python for Finance</h3>
-    <p style="margin: 0 0 10px; color: #555;">
-      Exercises from chapter 8 from 'Python for Finance' with additional comments.
-      <a href="https://home.tpq.io/books/py4fi/" target="_blank" rel="noopener noreferrer" style="color: #007bff; text-decoration: none;">View the book.</a>
+<ul class="entry-list">
+  <li class="entry">
+    <h3>Chapter 8 – Python for Finance</h3>
+    <p>
+      Exercises from chapter 8 of 'Python for Finance' with additional comments.
+      <a href="https://home.tpq.io/books/py4fi/">View the book.</a>
     </p>
-    <a href="https://nbviewer.org/url/{{ site.url | replace: 'https://', '' }}/files/notebooks/chapter8.ipynb" 
-       target="_blank" 
-       rel="noopener noreferrer" 
-       style="color: #007bff; text-decoration: none; font-weight: bold;">
-      Open in Nbviewer
-    </a>
-  </div>
-
-  <!-- <div class="notebook-item" style="margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px; background-color: #f9f9f9;">
-    <h3 style="margin: 0 0 10px;">Notebook 2</h3>
-    <p style="margin: 0 0 10px; color: #555;">Description: This is the second notebook description.</p>
-    <a href="https://nbviewer.org/url/{{ site.url | replace: 'https://', '' }}/files/notebooks/notebook2.ipynb" 
-       target="_blank" 
-       rel="noopener noreferrer" 
-       style="color: #007bff; text-decoration: none; font-weight: bold;">
-      Open in Nbviewer
-    </a>
-  </div> -->
-</div>
-
-
+    <a href="https://nbviewer.org/url/{{ site.url | replace: 'https://', '' }}/files/notebooks/chapter8.ipynb">Open in nbviewer</a>
+  </li>
+</ul>

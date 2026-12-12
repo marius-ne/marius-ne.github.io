@@ -1,0 +1,84 @@
+/* ==========================================================================
+   Design tokens
+   Palette and type scale follow darioamodei.com (ivory paper, near-black ink,
+   no accent colour). Typefaces follow LessWrong: ET Book for display text and
+   Warnock Pro / Palatino for body text.
+
+   Note: GitHub Pages compiles this with Ruby Sass 3.7, so avoid CSS min()/max()
+   (Sass would try to evaluate them) and use calc() for mixed-unit maths.
+   ========================================================================== */
+
+$bp-small: 480px;   // phones
+$bp-medium: 768px;  // tablets: footnotes become hover popovers
+$bp-wide: 1280px;   // desktop: contents on the left, sidenotes on the right
+
+@mixin dark-tokens {
+  color-scheme: dark;
+  --bg: #141413;
+  --bg-raised: #262624;
+  --text: #faf9f5;
+  --text-2: #b0aea5;
+  --text-3: #87867f;
+  --border: #3d3d3a;
+  --border-strong: #5e5d59;
+  --pill: rgba(255, 255, 255, 0.15);
+  --pill-hover: rgba(255, 255, 255, 0.3);
+  --highlight: rgba(180, 160, 160, 0.12);
+  --code-bg: #1f1f1d;
+  --img-outline: rgba(255, 255, 255, 0.08);
+  --shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
+  --photo-shadow: 0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 34px rgba(0, 0, 0, 0.35);
+}
+
+:root {
+  color-scheme: light;
+
+  /* Colour (darioamodei.com "ivory / slate" palette) */
+  --bg: #f5f4ee;
+  --bg-raised: #f0eee6;
+  --text: #141413;
+  --text-2: #5e5d59;
+  --text-3: #87867f;
+  --border: #d1cfc5;
+  --border-strong: #b0aea5;
+  --pill: rgba(0, 0, 0, 0.08);
+  --pill-hover: rgba(0, 0, 0, 0.15);
+  --highlight: rgba(190, 120, 80, 0.07);
+  --code-bg: #ebe9e0;
+  --selection: rgba(0, 100, 255, 0.26);
+  --img-outline: rgba(0, 0, 0, 0.08);
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  --photo-shadow: 0 2px 4px rgba(20, 20, 19, 0.05), 0 14px 34px rgba(20, 20, 19, 0.1);
+
+  /* Type (LessWrong typefaces). warnock-pro is only used if an Adobe Fonts
+     kit for it is added to the page; otherwise Palatino is used, as on LessWrong. */
+  --font-body: warnock-pro, "Palatino Linotype", Palatino, "Palatino LT STD", "Book Antiqua", Georgia, serif;
+  --font-display: "ET Book", warnock-pro, "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  --fs-body: 1.125rem;
+  --lh-body: 1.75;
+
+  /* Layout */
+  --measure: 38.75rem;     /* reading column, including padding (as on darioamodei.com) */
+  --pad: 1.25rem;
+  --sn-gap: 2.5rem;        /* space between text and sidenotes */
+  --sn-w: 18.75rem;        /* sidenote width, recalculated for narrower desktops */
+}
+
+[data-theme="dark"] {
+  @include dark-tokens;
+}
+
+/* Without JavaScript, follow the system setting */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    @include dark-tokens;
+  }
+}
+
+@media (max-width: $bp-medium - 1) {
+  :root {
+    --fs-body: 1.0625rem;
+  }
+}

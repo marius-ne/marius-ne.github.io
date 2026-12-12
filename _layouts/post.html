@@ -1,0 +1,36 @@
+---
+layout: default
+---
+{% comment %}
+  Article layout after darioamodei.com: title, italic subtitle, date, one reading column.
+  site.js adds the contents (left on wide screens, on top otherwise) when `toc: true`,
+  and turns markdown footnotes ([^1]) into LessWrong-style sidenotes.
+{% endcomment %}
+<article class="post container" id="top">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="post-subtitle">{{ page.subtitle }}</p>{% endif %}
+    <p class="post-meta">
+      {% if page.collection == 'publications' and page.venue %}<em>{{ page.venue }}</em> &middot; {% endif %}
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %Y' }}</time>
+    </p>
+  </header>
+
+  {% if page.toc %}<nav class="toc" aria-label="Contents" hidden></nav>{% endif %}
+
+  <div class="post-body prose">
+    {{ content }}
+
+    {% if page.collection == 'publications' %}
+      <div class="pub-details">
+        {% if page.authors %}<p>{{ page.authors }}</p>{% endif %}
+        {% if page.citation %}<p>{{ page.citation }}</p>{% endif %}
+        {% include pub-links.html item=page %}
+      </div>
+    {% endif %}
+  </div>
+
+  <footer class="post-footer">
+    <a href="#top">Back to top</a>
+  </footer>
+</article>
