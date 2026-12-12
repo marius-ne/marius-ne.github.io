@@ -1,36 +1,17 @@
-# The following is the order of the links in the header of the website.
-#
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
-#
-# NOTE that only one of the CV options should be selected, the first is for the
-#      Markdown formatted page while the second is generated using JSON.
+# Links in the site header, in order.
+# `collection` also marks the link as current on that collection's pages.
 
 main:
-  - title: "Code"
-    url: /codeMaster/
+  - title: "Writing"
+    url: /writing/
+    collection: posts
 
   - title: "Publications"
     url: /publications/
+    collection: publications
 
-#  - title: "Talks"
-#    url: /talks/    
+  - title: "Code"
+    url: /codeMaster/
 
-#  - title: "Teaching"
-#    url: /teaching/    
-    
-  - title: "Portfolio"
-    url: /portfolio/
-        
-  - title: "Blog Posts"
-    url: /year-archive/
-    
   - title: "CV"
-    url: /cv/
-    
-  # - title: "CV"
-  #   url: /cv-json/
-    
-  # - title: "Guide"
-  #   url: /markdown/
+    url: /files/cv.pdf

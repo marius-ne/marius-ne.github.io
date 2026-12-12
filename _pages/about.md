@@ -1,24 +1,19 @@
 ---
+layout: home
 permalink: /
-title: "About me"
-author_profile: true
-redirect_from: 
+title: "Marius Neuhalfen"
+description: "Master's student in mechanical engineering at RWTH Aachen University and machine learning & computer vision engineer at Blackswan Space."
+photo: /images/Foto_klein_NEUHALFEN.jpg
+tagline: "Machine Learning & Computer Vision Engineer at Blackswan Space"
+affiliation: "M.Sc. Mechanical Engineering, RWTH Aachen University"
+posts_limit: 5
+redirect_from:
   - /about/
   - /about.html
 ---
 
-**Welcome to my Website!**
-======
-This website is my place for sharing interesting stuff.
+I'm a Master's student in mechanical engineering at RWTH Aachen University and a machine learning & computer vision engineer at [Blackswan Space](https://blackswanspace.com/), where I lead the qualification of pose estimation algorithms for an upcoming in-orbit demonstration mission.
 
-Feel free to have a look around and contact me if something sparks your curiosity!
+Before that, I worked on vision-based navigation for in-space operations, including an internship at the [European Space Agency](https://www.esa.int/) (ESTEC) whose results I [presented at EUCASS 2025](/publication/EUCASS_Abstract_NEUHALFEN). I studied at École Centrale de Lille as part of a double degree with RWTH.
 
-*This website is adapted from the Academic Pages Github pages template. Check them out here for further information: [Academic Pages](https://github.com/academicpages/academicpages.github.io). The open-source repository of this website can be found [here](https://github.com/marius-ne/marius-ne.github.io).*
-
-
-
-<!--
-For more info
-------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
--->
+I'm now shifting my focus towards **optimization**, **control theory** and **renewable energy systems**, and I'm looking for a Master's thesis on the optimization of energy systems.

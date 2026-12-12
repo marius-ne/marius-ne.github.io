@@ -1,0 +1,15 @@
+{% comment %}
+  A figure with an optional caption, for posts.
+
+  Image:   {% include figure.html src="/images/posts/x/plot.png" alt="..." caption="..." %}
+  Iframe:  {% include figure.html iframe="/assets/plotly/fib_5000_sphere.html" height="480" caption="..." %}
+  Add wide=true to let the figure extend into the right margin on wide screens.
+{% endcomment %}
+<figure class="figure{% if include.wide %} figure--wide{% endif %}">
+  {% if include.iframe %}
+    <iframe src="{{ include.iframe | relative_url }}" height="{{ include.height | default: 480 }}" loading="lazy" title="{{ include.alt | default: include.caption | strip_html | escape }}"></iframe>
+  {% else %}
+    <img src="{{ include.src | relative_url }}" alt="{{ include.alt | default: include.caption | strip_html | escape }}" loading="lazy">
+  {% endif %}
+  {% if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif %}
+</figure>

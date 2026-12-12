@@ -1,0 +1,293 @@
+/* ==========================================================================
+   Home: structure from brunzema.github.io (photo, short CV, pictures for
+   each post), on the plain darioamodei.com background.
+   ========================================================================== */
+
+.hero {
+  margin: 1rem 0 2.75rem;
+  text-align: center;
+}
+
+.hero-photo {
+  display: block;
+  width: 7.5rem;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  margin: 0 auto 1.5rem;
+  object-fit: cover;
+  object-position: 50% 30%;
+  border-radius: 14px;
+  box-shadow: var(--photo-shadow);
+  outline: 1px solid var(--img-outline);
+  outline-offset: -1px;
+}
+
+.hero-name {
+  margin: 0;
+  font-size: clamp(2.6rem, 7vw, 3.6rem);
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.hero-tagline {
+  margin: 1rem 0 0;
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+
+.hero-affiliation {
+  margin: 0.15rem 0 0;
+  font-size: 1.05rem;
+  line-height: 1.45;
+  color: var(--text-2);
+}
+
+.home-bio {
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.25rem;
+  margin: 1.4rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1rem;
+
+  a {
+    color: var(--text-2);
+  }
+
+  a:hover {
+    color: var(--text);
+  }
+}
+
+.home-section {
+  margin-top: 3.5rem;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.9rem;
+}
+
+.section-title {
+  margin: 0;
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.section-link {
+  font-size: 0.95rem;
+  color: var(--text-2);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.section-link:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+/* --------------------------------------------------------------------------
+   Short CV: text only, one row per position
+   -------------------------------------------------------------------------- */
+
+.cv-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 1.25rem;
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--border);
+  line-height: 1.45;
+}
+
+.cv-item:first-child {
+  border-top: 0;
+  padding-top: 0.2rem;
+}
+
+.cv-role {
+  grid-column: 1;
+}
+
+.cv-org {
+  grid-column: 1;
+  font-size: 0.95rem;
+  color: var(--text-2);
+
+  a {
+    color: inherit;
+    text-decoration-color: var(--border-strong);
+  }
+
+  a:hover {
+    color: var(--text);
+  }
+}
+
+.cv-period {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  font-size: 0.9rem;
+  color: var(--text-2);
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+@media (max-width: $bp-small - 1) {
+  .cv-item {
+    grid-template-columns: 1fr;
+  }
+
+  .cv-period {
+    grid-column: 1;
+    grid-row: auto;
+    text-align: left;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Cards: picture on the left, text on the right (posts and publications)
+   -------------------------------------------------------------------------- */
+
+.card-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  gap: 1.25rem;
+  align-items: start;
+  padding: 1.2rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.card:first-child {
+  border-top: 0;
+  padding-top: 0.3rem;
+}
+
+.card-thumb {
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--bg-raised);
+  outline: 1px solid var(--img-outline);
+  outline-offset: -1px;
+  text-decoration: none;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+  }
+}
+
+.card:hover .card-thumb img {
+  transform: scale(1.03);
+}
+
+.card-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: 0.06em;
+  color: var(--text-2);
+  text-align: center;
+}
+
+.card-body {
+  min-width: 0;
+}
+
+.card-meta {
+  margin: 0 0 0.15rem;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--text-2);
+}
+
+.card-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.35rem;
+  line-height: 1.2;
+
+  a {
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: var(--text);
+    text-decoration: underline;
+    text-decoration-thickness: 0.06em;
+  }
+}
+
+.card-desc {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--text-2);
+}
+
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+  margin: 0.45rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+
+  a {
+    color: var(--text-2);
+  }
+
+  a:hover {
+    color: var(--text);
+  }
+}
+
+@media (max-width: $bp-small - 1) {
+  .card {
+    grid-template-columns: 5.75rem 1fr;
+    gap: 0.9rem;
+  }
+
+  .card-title {
+    font-size: 1.15rem;
+  }
+
+  .card-desc {
+    font-size: 0.9rem;
+  }
+
+  .card-placeholder {
+    font-size: 0.85rem;
+  }
+}

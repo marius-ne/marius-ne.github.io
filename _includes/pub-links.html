@@ -1,0 +1,14 @@
+{% comment %}
+  Links for a publication: paper, arXiv, slides, BibTeX, external link.
+  Usage: {% include pub-links.html item=page %}
+{% endcomment %}
+{% assign p = include.item %}
+{% if p.paperurl or p.arxivurl or p.slidesurl or p.bibtexurl or p.link %}
+<ul class="{{ include.class | default: 'link-row' }}">
+  {% if p.paperurl %}<li><a href="{{ p.paperurl }}">Paper</a></li>{% endif %}
+  {% if p.arxivurl %}<li><a href="{{ p.arxivurl }}">arXiv</a></li>{% endif %}
+  {% if p.slidesurl %}<li><a href="{{ p.slidesurl }}">Slides</a></li>{% endif %}
+  {% if p.bibtexurl %}<li><a href="{{ p.bibtexurl }}">BibTeX</a></li>{% endif %}
+  {% if p.link %}<li><a href="{{ p.link }}">Link</a></li>{% endif %}
+</ul>
+{% endif %}

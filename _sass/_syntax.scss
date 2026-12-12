@@ -1,0 +1,74 @@
+/* ==========================================================================
+   Code highlighting (Rouge), muted to sit on the ivory page
+   ========================================================================== */
+
+:root {
+  --hl-comment: #87867f;
+  --hl-keyword: #9b4a1f;
+  --hl-string: #4f6b2e;
+  --hl-number: #2f5d8a;
+  --hl-name: #6b3f8a;
+  --hl-error: #b3261e;
+}
+
+@mixin dark-highlight {
+  --hl-comment: #87867f;
+  --hl-keyword: #e0a174;
+  --hl-string: #a8c48a;
+  --hl-number: #8fb5db;
+  --hl-name: #c7a6e0;
+  --hl-error: #f2827a;
+}
+
+[data-theme="dark"] {
+  @include dark-highlight;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    @include dark-highlight;
+  }
+}
+
+.highlight {
+  .c, .c1, .cm, .cs, .cp, .cpf, .ch, .cd {
+    color: var(--hl-comment);
+    font-style: italic;
+  }
+
+  .k, .kc, .kd, .kn, .kp, .kr, .kt, .kv, .ow, .o {
+    color: var(--hl-keyword);
+  }
+
+  .s, .s1, .s2, .sb, .sc, .sd, .se, .sh, .si, .sx, .sr, .ss, .sa, .dl {
+    color: var(--hl-string);
+  }
+
+  .m, .mi, .mf, .mh, .mo, .mb, .mx, .il {
+    color: var(--hl-number);
+  }
+
+  .nf, .fm, .nc, .nn, .nd, .nb, .bp, .no {
+    color: var(--hl-name);
+  }
+
+  .err {
+    color: var(--hl-error);
+  }
+
+  .gd {
+    color: var(--hl-error);
+  }
+
+  .gi {
+    color: var(--hl-string);
+  }
+
+  .ge {
+    font-style: italic;
+  }
+
+  .gs {
+    font-weight: 700;
+  }
+}
