@@ -12,6 +12,16 @@ $bp-small: 480px;   // phones
 $bp-medium: 768px;  // tablets: footnotes become hover popovers
 $bp-wide: 1280px;   // desktop: contents on the left, sidenotes on the right
 
+// Reading column: its width including the side padding. The text itself is
+// $measure - 2 * $pad wide. Sidenotes and contents adjust to it automatically.
+$measure: 42.5rem;
+$pad: 1.25rem;
+
+// Sidenotes (desktop): gap to the text, margin to the window edge, largest width
+$sn-gap: 2.5rem;
+$sn-edge: 2.5rem;
+$sn-max: 18.75rem;
+
 @mixin dark-tokens {
   color-scheme: dark;
   --bg: #141413;
@@ -57,14 +67,15 @@ $bp-wide: 1280px;   // desktop: contents on the left, sidenotes on the right
   --font-display: var(--font-body);
   --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 
-  --fs-body: 1.125rem;
-  --lh-body: 1.75;
+  --fs-body: 1.125rem;     /* body text size */
+  --lh-body: 1.6;          /* line spacing of body text */
+  --fs-toc: 1.125rem;      /* "Contents" list next to posts (same size as body text, as on darioamodei.com) */
 
-  /* Layout */
-  --measure: 38.75rem;     /* reading column, including padding (as on darioamodei.com) */
-  --pad: 1.25rem;
-  --sn-gap: 2.5rem;        /* space between text and sidenotes */
-  --sn-w: 18.75rem;        /* sidenote width, recalculated for narrower desktops */
+  /* Layout (set by the Sass variables at the top of this file) */
+  --measure: #{$measure};
+  --pad: #{$pad};
+  --sn-gap: #{$sn-gap};
+  --sn-w: #{$sn-max};      /* sidenote width, recalculated for narrower desktops */
 }
 
 [data-theme="dark"] {
