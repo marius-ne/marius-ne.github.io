@@ -1,8 +1,8 @@
 /* ==========================================================================
    Design tokens
    Palette and type scale follow darioamodei.com (ivory paper, near-black ink,
-   no accent colour). Typefaces follow LessWrong: ET Book for display text and
-   Warnock Pro / Palatino for body text.
+   no accent colour). Type follows LessWrong's body text: Warnock Pro if
+   available, otherwise Palatino, for headings and text alike.
 
    Note: GitHub Pages compiles this with Ruby Sass 3.7, so avoid CSS min()/max()
    (Sass would try to evaluate them) and use calc() for mixed-unit maths.
@@ -50,10 +50,11 @@ $bp-wide: 1280px;   // desktop: contents on the left, sidenotes on the right
   --shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
   --photo-shadow: 0 2px 4px rgba(20, 20, 19, 0.05), 0 14px 34px rgba(20, 20, 19, 0.1);
 
-  /* Type (LessWrong typefaces). warnock-pro is only used if an Adobe Fonts
-     kit for it is added to the page; otherwise Palatino is used, as on LessWrong. */
+  /* Type: LessWrong's text serif. warnock-pro is only used if an Adobe Fonts
+     kit for it is added to the page; otherwise Palatino is used, as on LessWrong.
+     One typeface for everything, like a printed book. */
   --font-body: warnock-pro, "Palatino Linotype", Palatino, "Palatino LT STD", "Book Antiqua", Georgia, serif;
-  --font-display: "ET Book", warnock-pro, "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --font-display: var(--font-body);
   --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 
   --fs-body: 1.125rem;
