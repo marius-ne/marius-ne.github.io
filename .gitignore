@@ -14,3 +14,7 @@ node_modules
 package-lock.json
 
 testbook/
+
+# Private notes, kept on this computer only
+/HOW_TO_WRITE_A_POST.md
+/files/cv.pdf
