@@ -1,11 +1,16 @@
 # Short CV on the home page, newest first.
 # Fields: role, org, place (optional), period, url (optional, links the organisation).
-# The full CV is files/cv.pdf.
 
-- role: "Machine Learning & Computer Vision Engineer"
+- role: "Master's Thesis Student"
+  org: "Texas A&M Energy Institute"
+  place: "College Station, Texas"
+  period: "Oct 2026 – present"
+  url: "https://energy.tamu.edu/"
+
+- role: "Computer Vision & Machine Learning Engineer (freelance)"
   org: "Blackswan Space"
   place: "Vilnius (remote)"
-  period: "Oct 2025 – present"
+  period: "Oct 2025 – Sep 2026"
   url: "https://blackswanspace.com/"
 
 - role: "M.Sc. Mechanical Engineering"
@@ -14,7 +19,7 @@
   period: "2025 – 2027"
   url: "https://www.rwth-aachen.de/"
 
-- role: "Intern, pose estimation (with B.Sc. thesis)"
+- role: "Computer Vision Intern (with B.Sc. thesis)"
   org: "Blackswan Space"
   place: "Vilnius"
   period: "Mar – Sep 2025"

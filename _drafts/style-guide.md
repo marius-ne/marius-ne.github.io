@@ -12,9 +12,9 @@ The contents on the left are built from the `##` and `###` headings. Set `toc: f
 
 ## Text
 
-Everything is set in Palatino, the serif LessWrong uses when Warnock Pro is not available. Links look like [this link](https://example.com), *emphasis* like this, and **strong text** like this.[^fonts]
+Everything is set in Helvetica, or Arial on Windows. Links look like [this link](https://example.com), *emphasis* like this, and **strong text** like this.[^fonts]
 
-> A quote is set in italics with a thin rule on the left, as on darioamodei.com. It can span several lines and keeps the reading rhythm of the body text.
+> A quote is set in grey with a thin rule on the left. It can span several lines and keeps the reading rhythm of the body text.
 
 A horizontal rule (`---` on its own line) becomes a section break:
 
@@ -69,7 +69,7 @@ A long footnote shows how sidenotes stack when they would overlap.[^long] A seco
 
 [^how]: Write `text[^name]` in the text and `[^name]: The note.` anywhere in the post. The notes are numbered automatically in the order they are referenced.
 [^modes]: The full list of footnotes is always repeated at the end of the post, so notes also work without JavaScript and for screen readers.
-[^fonts]: Warnock Pro itself is only available through an Adobe Fonts subscription. If you add an Adobe Fonts kit for it to the page head, it is used automatically.
+[^fonts]: Both fonts are already installed on readers' devices, so nothing is downloaded.
 [^list]: Footnotes work inside lists too.
 [^after-figure]: Sidenotes align with the line that holds the reference.
 [^wide]: This note is placed so that it doesn't overlap the wide figure below.

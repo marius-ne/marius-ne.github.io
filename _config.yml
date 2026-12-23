@@ -129,6 +129,7 @@ include:
   - _pages
   - files
 exclude:
+  - files/cv.pdf
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

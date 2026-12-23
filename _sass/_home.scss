@@ -1,44 +1,65 @@
 /* ==========================================================================
-   Home: structure from brunzema.github.io (photo, short CV, pictures for
-   each post), on the plain darioamodei.com background.
+   Home: name on the left and photo on the right, then bio, short CV,
+   posts and publications.
    ========================================================================== */
 
+/* The name is the page title here, so the header doesn't repeat it */
+.layout-home .site-name {
+  display: none;
+}
+
 .hero {
-  margin: 1rem 0 2.75rem;
-  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin: 0.5rem 0 2rem;
+}
+
+.hero-text {
+  min-width: 0;
 }
 
 .hero-photo {
+  flex: none;
   display: block;
-  width: 7.5rem;
+  width: 11rem;
   height: auto;
   aspect-ratio: 4 / 5;
-  margin: 0 auto 1.5rem;
   object-fit: cover;
   object-position: 50% 30%;
-  border-radius: 14px;
-  box-shadow: var(--photo-shadow);
-  outline: 1px solid var(--img-outline);
-  outline-offset: -1px;
 }
 
 .hero-name {
   margin: 0;
-  font-size: clamp(2.1rem, 6vw, 2.6rem);
-  line-height: 1.1;
+  font-size: 2.25rem;
+  line-height: 1.15;
 }
 
 .hero-tagline {
-  margin: 1rem 0 0;
-  font-size: 1.05rem;
+  margin: 0.8rem 0 0;
   line-height: 1.45;
 }
 
 .hero-affiliation {
   margin: 0.15rem 0 0;
-  font-size: 1.05rem;
   line-height: 1.45;
   color: var(--text-2);
+}
+
+@media (max-width: $bp-small - 1) {
+  .hero {
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .hero-photo {
+    width: 6.5rem;
+  }
+
+  .hero-name {
+    font-size: 1.6rem;
+  }
 }
 
 .home-bio {
@@ -66,7 +87,7 @@
 }
 
 .home-section {
-  margin-top: 3.5rem;
+  margin-top: 2.75rem;
 }
 
 .section-head {
@@ -79,7 +100,7 @@
 
 .section-title {
   margin: 0;
-  font-size: 1.6rem;
+  font-size: 1.3rem;
   line-height: 1.2;
 }
 
@@ -188,7 +209,6 @@
   display: block;
   aspect-ratio: 4 / 3;
   overflow: hidden;
-  border-radius: 8px;
   background: var(--bg-raised);
   outline: 1px solid var(--img-outline);
   outline-offset: -1px;
@@ -199,12 +219,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 0.4s ease;
   }
-}
-
-.card:hover .card-thumb img {
-  transform: scale(1.03);
 }
 
 .card-placeholder {
@@ -215,7 +230,6 @@
   padding: 0.5rem;
   font-family: var(--font-display);
   font-size: 1.15rem;
-  letter-spacing: 0.06em;
   color: var(--text-2);
   text-align: center;
 }
@@ -233,7 +247,7 @@
 
 .card-title {
   margin: 0 0 0.35rem;
-  font-size: 1.35rem;
+  font-size: 1.1rem;
   line-height: 1.2;
 
   a {
@@ -279,7 +293,7 @@
   }
 
   .card-title {
-    font-size: 1.15rem;
+    font-size: 1.05rem;
   }
 
   .card-desc {

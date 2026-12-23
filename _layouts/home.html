@@ -2,19 +2,20 @@
 layout: default
 ---
 {% comment %}
-  Home page: structure from brunzema.github.io (photo on top, short bio, short CV,
-  a picture for each post) on the plain darioamodei.com page.
+  Home page: name on the left, photo on the right, then bio, short CV, posts and publications.
   The bio is the page content; hero text is set in the page's front matter;
   the short CV comes from _data/cv_short.yml.
 {% endcomment %}
 <div class="home container">
   <section class="hero">
-    {% if page.photo %}
-      <img class="hero-photo" src="{{ page.photo | relative_url }}" alt="Photo of {{ site.author.name }}" width="240" height="300">
-    {% endif %}
+    <div class="hero-text">
     <h1 class="hero-name">{{ site.author.name }}</h1>
     {% if page.tagline %}<p class="hero-tagline">{{ page.tagline }}</p>{% endif %}
     {% if page.affiliation %}<p class="hero-affiliation">{{ page.affiliation }}</p>{% endif %}
+    </div>
+    {% if page.photo %}
+      <img class="hero-photo" src="{{ page.photo | relative_url }}" alt="Photo of {{ site.author.name }}" width="240" height="300">
+    {% endif %}
   </section>
 
   <section class="home-intro" aria-label="About">
@@ -25,7 +26,6 @@ layout: default
       {% if site.author.github %}<li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>{% endif %}
       {% if site.author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a></li>{% endif %}
       {% if site.author.email %}<li><a href="mailto:{{ site.author.email }}">Email</a></li>{% endif %}
-      <li><a href="{{ '/files/cv.pdf' | relative_url }}">CV (PDF)</a></li>
     </ul>
   </section>
 
@@ -33,7 +33,6 @@ layout: default
     <section class="home-section" aria-labelledby="cv-title">
       <div class="section-head">
         <h2 id="cv-title" class="section-title">Short CV</h2>
-        <a class="section-link" href="{{ '/files/cv.pdf' | relative_url }}">Full CV &rarr;</a>
       </div>
       <ol class="cv-list">
         {% for item in site.data.cv_short %}
@@ -52,7 +51,7 @@ layout: default
     <section class="home-section" aria-labelledby="writing-title">
       <div class="section-head">
         <h2 id="writing-title" class="section-title">Writing</h2>
-        <a class="section-link" href="{{ '/writing/' | relative_url }}">All posts &rarr;</a>
+        <a class="section-link" href="{{ '/writing/' | relative_url }}">All posts</a>
       </div>
       <ul class="card-list">
         {% for post in site.posts limit: posts_limit %}
@@ -67,7 +66,7 @@ layout: default
     <section class="home-section" aria-labelledby="publications-title">
       <div class="section-head">
         <h2 id="publications-title" class="section-title">Publications</h2>
-        <a class="section-link" href="{{ '/publications/' | relative_url }}">All publications &rarr;</a>
+        <a class="section-link" href="{{ '/publications/' | relative_url }}">All publications</a>
       </div>
       <ul class="card-list">
         {% for pub in publications limit: posts_limit %}

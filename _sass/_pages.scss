@@ -8,7 +8,7 @@
 
 .page-title {
   margin: 0.4em 0 0.3em;
-  font-size: 2.6rem;
+  font-size: 2rem;
   line-height: 1.1;
 }
 
@@ -23,11 +23,11 @@
 
 .page-section-title {
   margin: 0 0 0.8rem;
-  font-size: 1.4rem;
+  font-size: 1.3rem;
   line-height: 1.2;
 }
 
-/* Bulleted link list, as on the darioamodei.com home page */
+/* Bulleted link list */
 .link-list {
   display: flex;
   flex-direction: column;
@@ -82,18 +82,18 @@
   }
 
   .card-title {
-    font-size: 1.35rem;
+    font-size: 1.1rem;
     line-height: 1.2;
     margin: 0 0 0.35rem;
   }
 
   .entry h3 {
-    font-size: 1.3rem;
+    font-size: 1.1rem;
     margin: 0 0 0.3rem;
   }
 
   .page-section-title {
-    font-size: 1.4rem;
+    font-size: 1.3rem;
     line-height: 1.2;
     margin: 0 0 0.8rem;
   }
@@ -110,7 +110,7 @@
 
 @media (max-width: $bp-small - 1) {
   .prose .card-title {
-    font-size: 1.15rem;
+    font-size: 1.05rem;
   }
 }
 
@@ -132,7 +132,7 @@
 
   h3 {
     margin: 0 0 0.3rem;
-    font-size: 1.3rem;
+    font-size: 1.1rem;
     line-height: 1.25;
   }
 

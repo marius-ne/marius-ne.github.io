@@ -1,8 +1,7 @@
 /* ==========================================================================
    Design tokens
-   Palette and type scale follow darioamodei.com (ivory paper, near-black ink,
-   no accent colour). Type follows LessWrong's body text: Warnock Pro if
-   available, otherwise Palatino, for headings and text alike.
+   Plain white page, near-black text, blue links, and one ordinary sans serif
+   (Helvetica, or Arial on Windows) for everything.
 
    Note: GitHub Pages compiles this with Ruby Sass 3.7, so avoid CSS min()/max()
    (Sass would try to evaluate them) and use calc() for mixed-unit maths.
@@ -24,52 +23,50 @@ $sn-max: 18.75rem;
 
 @mixin dark-tokens {
   color-scheme: dark;
-  --bg: #141413;
-  --bg-raised: #262624;
-  --text: #faf9f5;
-  --text-2: #b0aea5;
-  --text-3: #87867f;
-  --border: #3d3d3a;
-  --border-strong: #5e5d59;
+  --bg: #121212;
+  --bg-raised: #242424;
+  --text: #f2f2f2;
+  --text-2: #adadad;
+  --text-3: #858585;
+  --border: #3a3a3a;
+  --border-strong: #5c5c5c;
+  --link: #8ab8f0;
   --pill: rgba(255, 255, 255, 0.15);
   --pill-hover: rgba(255, 255, 255, 0.3);
-  --highlight: rgba(180, 160, 160, 0.12);
-  --code-bg: #1f1f1d;
+  --highlight: rgba(255, 255, 255, 0.1);
+  --code-bg: #1e1e1e;
   --img-outline: rgba(255, 255, 255, 0.08);
   --shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
-  --photo-shadow: 0 2px 4px rgba(0, 0, 0, 0.3), 0 14px 34px rgba(0, 0, 0, 0.35);
 }
 
 :root {
   color-scheme: light;
 
-  /* Colour (darioamodei.com "ivory / slate" palette) */
-  --bg: #f5f4ee;
-  --bg-raised: #f0eee6;
-  --text: #141413;
-  --text-2: #5e5d59;
-  --text-3: #87867f;
-  --border: #d1cfc5;
-  --border-strong: #b0aea5;
+  /* Colour */
+  --bg: #ffffff;
+  --bg-raised: #f3f3f3;
+  --text: #111111;
+  --text-2: #595959;
+  --text-3: #767676;
+  --border: #dddddd;
+  --border-strong: #aaaaaa;
+  --link: #0b4f9e;
   --pill: rgba(0, 0, 0, 0.08);
   --pill-hover: rgba(0, 0, 0, 0.15);
-  --highlight: rgba(190, 120, 80, 0.07);
-  --code-bg: #ebe9e0;
+  --highlight: rgba(0, 0, 0, 0.05);
+  --code-bg: #f3f3f3;
   --selection: rgba(0, 100, 255, 0.26);
   --img-outline: rgba(0, 0, 0, 0.08);
   --shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-  --photo-shadow: 0 2px 4px rgba(20, 20, 19, 0.05), 0 14px 34px rgba(20, 20, 19, 0.1);
 
-  /* Type: LessWrong's text serif. warnock-pro is only used if an Adobe Fonts
-     kit for it is added to the page; otherwise Palatino is used, as on LessWrong.
-     One typeface for everything, like a printed book. */
-  --font-body: warnock-pro, "Palatino Linotype", Palatino, "Palatino LT STD", "Book Antiqua", Georgia, serif;
+  /* Type: installed fonts only, nothing is downloaded */
+  --font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-display: var(--font-body);
   --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 
-  --fs-body: 1.125rem;     /* body text size */
+  --fs-body: 1.0625rem;    /* body text size */
   --lh-body: 1.6;          /* line spacing of body text */
-  --fs-toc: 1.4rem;       /* "Contents" list next to posts */
+  --fs-toc: 1.1rem;       /* "Contents" list next to posts */
 
   /* Layout (set by the Sass variables at the top of this file) */
   --measure: #{$measure};
@@ -91,6 +88,6 @@ $sn-max: 18.75rem;
 
 @media (max-width: $bp-medium - 1) {
   :root {
-    --fs-body: 1.0625rem;
+    --fs-body: 1rem;
   }
 }
